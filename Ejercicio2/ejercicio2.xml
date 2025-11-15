@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<plataforma fecha_publicacion="2025-11-11"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="ejercicio2.xsd">
+<!-- <!DOCTYPE plataforma SYSTEM "ejercicio2.dtd">
+<plataforma fecha_publicacion="2025-01-01">-->
+
+    <cursos>
+        <curso id="c1">
+            <titulo>Desarrollo de aplicaciones Web</titulo>
+            <nivel>Superior</nivel>
+            <modalidad>Online</modalidad>
+            <horas>2000</horas>
+        </curso>
+    </cursos>
+    
+    <alumnos>
+        <alumno id="a1">
+            <nombre>Alex García</nombre>
+            <email>alex@email.com</email>
+        </alumno>
+    </alumnos>
+    
+    <matriculas>
+        <matricula id="m1" alumnoRef="a1" cursoRef="c1">
+            <fecha_alta>2025-09-10</fecha_alta>
+            <estado>Activa</estado>
+        </matricula>
+    </matriculas>
+    
+    <evaluaciones>
+        <evaluacion id="e1" matriculaRef="m1">
+            <instrumento>Examen</instrumento>
+            <convocatoria>Ordinaria</convocatoria>
+            <nota>7.5</nota>
+        </evaluacion>
+    </evaluaciones>
+    
+</plataforma>

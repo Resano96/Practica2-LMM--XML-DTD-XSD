@@ -1,0 +1,51 @@
+<!ELEMENT catalogo (libros, revistas, usuarios, prestamos)>
+<!ATTLIST catalogo
+    fecha CDATA #REQUIRED
+>
+
+<!ELEMENT libros (libro+)>
+<!ELEMENT libro (titulo, anio, autores, etiquetas?)>
+<!ATTLIST libro
+    id ID #REQUIRED
+    categoria (novela | tecnico) #REQUIRED
+    isbn CDATA #REQUIRED
+    paginas CDATA #IMPLIED
+>
+
+<!ELEMENT revistas (revista*)>
+<!ELEMENT revista (titulo, anio)>
+<!ATTLIST revista
+    id ID #REQUIRED
+    area (computacion | fisica) #REQUIRED
+    issn CDATA #REQUIRED
+    numero CDATA #REQUIRED
+>
+
+<!ELEMENT usuarios (usuario*)>
+<!ELEMENT usuario (nombre, email)>
+<!ATTLIST usuario
+    id ID #REQUIRED
+    tipo (alumno | profesor) #REQUIRED
+>
+
+<!ELEMENT prestamos (prestamo*)>
+<!ELEMENT prestamo (fecha_inicio, fecha_fin?, estado)>
+<!ATTLIST prestamo
+    id ID #REQUIRED
+    itemRef IDREF #REQUIRED
+    usuarioRef IDREF #REQUIRED
+>
+
+<!ELEMENT autores (autor+)>
+<!ELEMENT autor (nombre, orcid?)>
+<!ELEMENT etiquetas (etiqueta+)>
+
+<!ELEMENT titulo (#PCDATA)>
+<!ELEMENT anio (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT orcid (#PCDATA)>
+<!ELEMENT etiqueta (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT fecha_inicio (#PCDATA)>
+<!ELEMENT fecha_fin (#PCDATA)>
+<!ELEMENT estado (#PCDATA)>

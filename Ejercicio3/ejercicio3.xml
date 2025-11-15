@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="ejercicio3.xsd"> 
+
+<!-- <!DOCTYPE library SYSTEM "ejercicio3.dtd">
+<library>-->
+    <book>
+        <title>Teo en barco</title>
+        <author>Teo</author>
+        <year>1990</year>
+        <publisher>El barco</publisher>
+        <pages>15</pages>
+    </book>
+    <book>
+        <title>Teo en el zoo</title>
+        <author>Teo</author>
+        <year>1990</year>
+        <publisher>El zoo</publisher>
+        <pages>15</pages>
+        
+    </book>
+    <book>
+        <title>Teo en la carcel</title>
+        <author>Teo</author>
+        <year>1990</year>
+        <publisher>La carcel</publisher>
+        <pages>15</pages>
+    </book>
+</library>
